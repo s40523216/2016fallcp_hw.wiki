@@ -9,14 +9,25 @@
 計算機程式語言 - 學習順序: Python3 -> Javascript -> C/C++ -> Java -> *
 
 w1:創建自己的github帳號並且建立2016fallcp_hw倉儲且將每週的筆記寫入wiki中
+
 w2:安排學員座位利用Python3 亂數分組排座位程式
+
 w3:ShareX拍影片
+
 w4:瀏覽器proxy設定 proxy.mde.tw 連接埠:3128
+
 w5:學習git clone運用
+
 w6:leo的應用
+
 ctrl+u 向上移動
+
 ctrl+d 向下移動
+
 ctrl+r 向右移動
+
 ctrl+l 向左移動
+
 ctrl+i 新增內容
+
 w7:建立自己的網誌https://s40523216.github.io/2016fallcp_hw/

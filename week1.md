@@ -14,3 +14,9 @@ w3:ShareX拍影片
 w4:瀏覽器proxy設定 proxy.mde.tw 連接埠:3128
 w5:學習git clone運用
 w6:leo的應用
+ctrl+u 向上移動
+ctrl+d 向下移動
+ctrl+r 向右移動
+ctrl+l 向左移動
+ctrl+i 新增內容
+w7:建立自己的網誌https://s40523216.github.io/2016fallcp_hw/

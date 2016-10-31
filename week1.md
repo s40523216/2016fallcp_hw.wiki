@@ -5,3 +5,12 @@
 程式能力 - 利用工具安排規劃特定格式化流程的能力.
 
 想像能力 - 因想而成像, 思令其成真之能力.
+
+計算機程式語言 - 學習順序: Python3 -> Javascript -> C/C++ -> Java -> *
+
+w1:創建自己的github帳號並且建立2016fallcp_hw倉儲且將每週的筆記寫入wiki中
+w2:安排學員座位利用Python3 亂數分組排座位程式
+w3:ShareX拍影片
+w4:瀏覽器proxy設定 proxy.mde.tw 連接埠:3128
+w5:學習git clone運用
+w6:leo的應用
